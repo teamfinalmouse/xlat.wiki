@@ -24,8 +24,10 @@ Motion @ 1K | 833 | Motion sync disabled, 50 samples
 mode | average latency (us) | comment
 -- | -- | --
 Clicks @ 8K | 540 | 250 samples
-Clicks @ 8K, with motion | 900 | 250 samples. Worse result because of buffering in 8K mode. Mouse is sending 4 buffered packets every 500us.
+Clicks @ 8K, with motion | 900 | 250 samples. Worse result because of buffering in 8K mode*
 Clicks @ 4K | 569 | 250 samples
+
+(*) Razer's 8K mode is sending 4 buffered packets every 500us (-> 4 packets at 2K wireless interval = 8K packets per second, but with a worse latency).
 
 ## Logitech G Pro X Superlight 2
 mode | average latency (us) | comment

@@ -1,4 +1,6 @@
-# Welcome to the XLAT wiki!
+![XLAT logo](https://github.com/teamfinalmouse/xlat/blob/main/img/xlat_logo_black_33.png)
+
+# Welcome to the Finalmouse XLAT wiki!
 
 For an introduction to what XLAT is and how to use it, please see https://github.com/teamfinalmouse/xlat/blob/main/README.md
 

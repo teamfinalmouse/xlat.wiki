@@ -32,8 +32,22 @@ We recommend the SEGGER JLink software.
 
 ## Step 4: Hardware Modification
 - Place a **2.54 mm pinheader** on the **CN7 connector** of the devboard.
-- Solder wires to **pin 7** and **pin 5**.
-- Short **pin 5** and **pin 4** together by soldering a wire or a solder bridge between them.
+- Solder wires to:
+  -  **CN7 pin 7** -> GND / GROUND
+  -  **CN7 pin 5** -> INPUT / BUTTON
+- Short **CN7 pin 5** and **CN7 pin 4** together by soldering a wire or a solder bridge between them.
+
+- It's advised to isolate the solderpoints with some heatshrink.
+- It's also a good idea to make mechanical stress-relief point e.g. by using a tie-wrap and the composite RCA connector on the PCB (see images below) 
+
+Here's a close-up of CN7:
+
+![CN7 close-up](https://github.com/teamfinalmouse/xlat/blob/main/img/xlat_cn7_close.jpg?raw=true)
+
+Here's an overview of what the board should look like:
+
+![Devboard overview](https://github.com/teamfinalmouse/xlat/blob/main/img/xlat_cn7.jpg?raw=true)
+
 
 ## Step 5: Identify the Pins
 - **Pin 7** is the **GND (Ground) pin**.

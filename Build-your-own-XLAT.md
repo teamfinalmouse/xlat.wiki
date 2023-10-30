@@ -12,6 +12,7 @@ We recommend the SEGGER JLink software.
 - STLink to JLink conversion tool: https://www.segger.com/products/debug-probes/j-link/models/other-j-links/st-link-on-board/
 - STLink software: https://www.st.com/en/development-tools/stm32cubeprog.html
 
+
 ## Step 1: Acquire the Necessary Hardware
 - Purchase the **STM32F746G-Disco Devboard** from a reputable distributor.
 - Obtain a **Micro-USB OTG Cable**, a **Mini-USB Cable**, and a **5V USB Power Brick**.
@@ -20,14 +21,25 @@ We recommend the SEGGER JLink software.
 - Either build the XLAT firmware from source or download the pre-compiled firmware from the release page.
 
 ## Step 3: Flash the Firmware
-- If using **ST Link software**:
-    - Connect the devboard to your computer.
-    - Launch the ST Link software.
-    - Load the XLAT firmware and flash it to the board.
 - If using **JLink software**:
     - First, cross-flash the devboard to a JLink using appropriate software.
     - Connect the devboard to your computer.
-    - Launch the JLink software.
+    - Launch the JLink software: "J-Link Commander"
+    - Load the XLAT firmware and flash it to the board:
+      ```
+      connect
+      [fill in STM32F746NG when asked for the device]
+      [press S to select SWD]
+      [press ENTER to confirm the default speed of 4000]
+      loadfile path/to/xlat.elf
+      r
+      g
+      q
+      ```
+
+- If using **ST Link software**:
+    - Connect the devboard to your computer.
+    - Launch the ST Link software.
     - Load the XLAT firmware and flash it to the board.
 
 ## Step 4: Hardware Modification

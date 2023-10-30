@@ -25,7 +25,7 @@ mode | average latency (us) | standard deviation (us) | comment
 -- | -- | -- | -- 
 Clicks @ 8K | 439 | 38 | 1000 samples
 Clicks @ 8K, with motion | 1067 | 340 | 500 samples. Worse result because of buffering in 8K mode*
-Clicks @ 4K | 569 | | 250 samples
+Clicks @ 4K | 539 | 65 | 1000 samples
 
 (*) Razer's 8K mode is sending 4 buffered packets every 500us (-> 4 packets at 2K wireless interval = 8K packets per second, but with a worse latency).
 

@@ -33,7 +33,7 @@ Clicks @ 4K | 569 | 250 samples
 mode | average latency (us) | standard deviation (us) | comment
 -- | -- | -- | -- 
 Clicks @ 2K, optical mode | 488 | 160 | 1000 samples
-Clicks @ 2K, hybrid mode | 854 | 154 | 1000 samples
+Clicks @ 2K, hybrid mode | 854 | 154 | 500 samples
 Clicks @ 1K, optical mode | 727 | 285 | 500 samples
-Clicks @ 1K, hybrid mode | 1097 | 293 | 1000 samples
+Clicks @ 1K, hybrid mode | 1097 | 293 | 500 samples
 

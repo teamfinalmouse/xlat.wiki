@@ -30,6 +30,10 @@ Clicks @ 4K | 569 | 250 samples
 (*) Razer's 8K mode is sending 4 buffered packets every 500us (-> 4 packets at 2K wireless interval = 8K packets per second, but with a worse latency).
 
 ## Logitech G Pro X Superlight 2
-mode | average latency (us) | comment
--- | -- | --
-Clicks @ 2K | 516 | 500 samples
+mode | average latency (us) | standard deviation (us) | comment
+-- | -- | -- | -- 
+Clicks @ 2K, optical mode | 488 | 160 | 1000 samples
+Clicks @ 2K, hybrid mode | 854 | 154 | 1000 samples
+Clicks @ 1K, optical mode | 727 | 285 | 500 samples
+Clicks @ 1K, hybrid mode | 1097 | 293 | 1000 samples
+

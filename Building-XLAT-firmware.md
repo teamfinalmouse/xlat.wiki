@@ -36,8 +36,8 @@ To build the project using CMake:
 ```
 mkdir build
 cd build
-cmake ..
-make
+cmake .. -DCMAKE_TOOLCHAIN_FILE=arm-none-eabi.cmake -DCMAKE_BUILD_TYPE=Release
+make -j
 ```
 
 This will compile the project, and the firmware binary (`xlat.elf`) should be in the `build` directory.

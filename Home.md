@@ -4,6 +4,9 @@
 
 For an introduction to what XLAT is and how to use it, please see https://github.com/teamfinalmouse/xlat/blob/main/README.md
 
+There's also this overview video:<br/>
+[![XLAT overview video](http://img.youtube.com/vi/RyWXZj3j_xU/0.jpg)](http://www.youtube.com/watch?v=RyWXZj3j_xU "XLAT overview")
+
 
 On this wiki, you'll find information on how to build the XLAT firmware, a list of curated latency measurement results of popular mice, how to connect different mice to XLAT and even how to build your own XLAT from scratch.
 

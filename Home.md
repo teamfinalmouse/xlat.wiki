@@ -11,9 +11,8 @@ There's also this overview video:<br/>
 On this wiki, you'll find information on how to build the XLAT firmware, a list of curated latency measurement results of popular mice, how to connect different mice to XLAT and even how to build your own XLAT from scratch.
 
 ## Known limitations
-The current XLAT firmware is not fully parsing USB HID descriptors and is expecting click data to be in a "standard" location inside the USB HID reports. This works for most mice, but not all. For example, some Vaxee mice might put the click data in a non-standard (not standard HID BOOT protocol). The same is true e.g. for the Glorious Model O 2 Wireless. 
-
-We are currently working on implementing a full HID descriptor parser, but it's not ready yet. Once this works, a new XLAT version will be released and this should add support for many more mouse models.
+ -Latest XLAT firmware is now fully parsing USB HID descriptors and tried to auto-detect where click data is inside the USB HID reports. This works for most mice, but not all.
+- Some mice, like compx MCU-based mice (Like most Lamzu mice) are showing up as HID Keyboard, in addition to just an HID Mouse. XLAT doesn't properly detect this situation yet.
 
 
 ![XLAT usage example](https://github.com/teamfinalmouse/xlat/blob/main/img/xlat_sample.png)

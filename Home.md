@@ -12,7 +12,6 @@ On this wiki, you'll find information on how to build the XLAT firmware, a list 
 
 ## Known limitations
  -Latest XLAT firmware is now fully parsing USB HID descriptors and tried to auto-detect where click data is inside the USB HID reports. This works for most mice, but not all.
-- Some mice, like compx MCU-based mice (Like most Lamzu mice) are showing up as HID Keyboard, in addition to just an HID Mouse. XLAT doesn't properly detect this situation yet.
 
 
 ![XLAT usage example](https://github.com/teamfinalmouse/xlat/blob/main/img/xlat_sample.png)

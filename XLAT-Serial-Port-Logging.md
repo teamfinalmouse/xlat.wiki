@@ -33,6 +33,9 @@ To enable this functionality, the internal Virtual COM Port feature of the embed
   - Parity: None
   - Flow control: None
 
+![image](https://github.com/teamfinalmouse/xlat/assets/3796135/ac32797b-961f-4096-b7ed-540f62931dbf)
+
+
 7. You should see XLAT output appearing on the terminal:
 
 ![image](https://github.com/teamfinalmouse/xlat/assets/3796135/3dd361c8-f777-4e3b-b2a0-8ba2952f47f8) 

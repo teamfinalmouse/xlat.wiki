@@ -1,9 +1,26 @@
 This is a list of curated latency measurement results of popular gaming mice.
 
-## Finalmouse UltralightX (ULX)
+## Finalmouse UltralightX (ULX) firmware v8.0.3
+mode | average latency (us) | comment
+-- | -- | --
+Clicks @ 8K | 344 | 1000 samples
+Clicks @ 4K | 373 | 1000 samples
+Clicks @ 2K | 344 | 1000 samples
+Clicks @ 1K | 328 | 1000 samples
+Clicks @ .5K | 319 | 1000 samples
+  |   |  
+Motion @ 4K, motion sync | 668 | Motion sync enabled, 100 samples
+Motion @ 2K, motion sync | 1006 | Motion sync enabled, 100 samples
+Motion @ 1K, motion sync | 1475 | Motion sync enabled, 100 samples
+Motion @ .5K, motion sync | 3122 | Motion sync enabled, 100 samples
+  |   |  
+Motion @ 8K | 444 | Motion sync disabled, 100 samples
+Motion @ 4K | 479 | Motion sync disabled, 100 samples
+Motion @ 2K | 677 | Motion sync disabled, 100 samples
+Motion @ 1K | 836 | Motion sync disabled, 100 samples
+Motion @ .5K | 1258 | Motion sync disabled, 100 samples
 
-Note: tested on firmware v2.0.8
-
+## Finalmouse UltralightX (ULX) firmware v2.0.8
 
 mode | average latency (us) | comment
 -- | -- | --
